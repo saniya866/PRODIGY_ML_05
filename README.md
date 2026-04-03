@@ -4,7 +4,7 @@ Developed an image classification system that identifies food items and provides
 🛠️ Technical Stack
 Model Architecture: MobileNetV2 (Pre-trained on ImageNet)
 
-Framework: TensorFlow / Keras
+Framework: TensorFlow / Keras.
 
 Libraries: PIL (Pillow), NumPy, Matplotlib, Ipywidgets
 
